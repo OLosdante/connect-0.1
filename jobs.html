@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore current job opportunities on Connect.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Birthstone&family=Exo:ital,wght@0,100..900;1,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Orbitron:wght@400..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <title>Jobs | Connect</title>
+</head>
+<body>
+    <nav class="nav" aria-label="Main navigation">
+        <div class="title">Connect</div>
+        <a class="navbtn" href="index.html">Home</a>
+        <a class="navbtn" href="jobs.html" aria-current="page">Jobs</a>
+        <a class="navbtn" href="aboutus.html">About Us</a>
+        <a class="navbtn" href="blogs.html">Blogs</a>
+        <a class="navbtn" href="mailto:olosdante@gnail.com">Contact us</a>
+        <button id="mobilenav" class="mobileNav" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </nav>
+    <div id="mobileN" class="mobileN" aria-label="Mobile navigation">
+        <a class="navbtnM" href="index.html">Home</a>
+        <a class="navbtnM" href="jobs.html" aria-current="page">Jobs</a>
+        <a class="navbtnM" href="aboutus.html">About Us</a>
+        <a class="navbtnM" href="blogs.html">Blogs</a>
+        <a class="navbtnM" href="mailto:olosdante@gnail.com">Contact us</a>
+    </div>
+
+    <main class="jobs-page">
+        <header class="jobs-hero">
+            <p class="jobs-eyebrow">FIND YOUR NEXT OPPORTUNITY</p>
+            <h1>Explore jobs</h1>
+            <p>Browse current openings and find a role that fits your life.</p>
+        </header>
+
+        <section class="job-tools" aria-label="Search and filter jobs">
+            <label>
+                <span class="sr-only">Search jobs</span>
+                <input id="jobSearch" type="search" placeholder="Search title, company, or location">
+            </label>
+            <label>
+                <span class="sr-only">Filter by work type</span>
+                <select id="jobType">
+                    <option value="">All work types</option>
+                    <option value="Remote">Remote</option>
+                    <option value="Hybrid">Hybrid</option>
+                    <option value="Onsite">Onsite</option>
+                    <option value="Internship">Internship</option>
+                    <option value="Contract">Contract</option>
+                </select>
+            </label>
+        </section>
+
+        <p id="jobsStatus" class="jobs-status" role="status">Loading jobs…</p>
+        <section id="jobListings" class="job-listings" aria-label="Available jobs"></section>
+    </main>
+
+    <footer class="footer">
+         <div class="social-item">
+                <i  class="fab fa-linkedin-in"></i>
+                <p class="socials">Linkedin</p>
+            </div>            
+            <div class="social-item">
+                <i class="fab fa-twitter"></i>
+                <p class="socials">Twitter(X)</p>
+            </div>
+            <div class="social-item">
+                <i class="fa-solid fa-phone"></i>
+                <p class="fp">+234 911 439 6558</p>
+            </div>
+            <div class="social-item">
+                <i class="fa-solid fa-envelope"></i>
+                <p class="fp">olosdante@gnail.com</p>
+            </div>
+        <p class="copyright">Copyright © 2026 Connect. All rights reserved.</p>
+    </footer>
+
+    <script src="jobs.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "connect-job-listings",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "description": "Connect static website and Cloudflare Pages Functions"
+}

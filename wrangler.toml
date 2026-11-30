@@ -1,0 +1,9 @@
+name = "connect-job-listings"
+compatibility_date = "2026-11-30"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "connect-jobs"
+database_id = "0d70b353-331a-427b-93b7-4a44edcfd9d3"
+migrations_dir = "migrations"
